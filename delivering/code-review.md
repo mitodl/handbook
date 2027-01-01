@@ -5,7 +5,7 @@ parent: How We Deliver
 # Code Review
 A guide for reviewing code and having your code reviewed.
 
-> Peer code reviews are the single biggest thing you can do to improve your code - [Jeff Atwood](http://blog.codinghorror.com/code-reviews-just-do-it/)
+> Peer code reviews are the single biggest thing you can do to improve your code - [Jeff Atwood](https://blog.codinghorror.com/code-reviews-just-do-it/)
 
 # Purpose
 Code review is an important part of a team's development process. It helps to:
@@ -37,8 +37,9 @@ solution:" comments. Post a follow-up comment summarizing offline discussion.
 
 # Having Your Code Reviewed
 * Review your code before anybody else.
-* Provide context about what the change is and why is it important - Write informative commit messages [4] and pull request descriptions.
-* Use the pull request description template [3]. You only need to answer the relevant questions. Pro tip: use the bookmarklet [11] or chrome extension [12] for pull request description templates.
+* Write [commit messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) that explain why the change is needed.
+* Fill in the relevant sections of the pull request template. If the description is blank, copy the [Open Learning template](https://github.com/mitodl/.github/blob/main/.github/pull_request_template.md).
+* Give the reviewer a way to reproduce the problem. Include any setup, the steps to follow, and what they should see before and after the change.
 * Annotate your code reviews. Add comments anywhere that you feel will help the reviewer understand your code.
 * Be grateful for the reviewer's suggestions. ("Good call. I'll make that
 change.")
@@ -84,26 +85,12 @@ Some suggestions of things to look for when reviewing code:
 * Are there tests? It's not enough to be testable, code should be tested.
 * Things related to your area of expertise
 
-Pro tip: Keep your own checklist of things you look for in a code review as in [9] [7].
+Keep a short [review checklist](https://kevinlondon.com/2015/05/05/code-review-best-practices/) for problems you often see. For a bug fix, can you get the new test to fail on the original code for the reason described in the ticket?
 
 # Links
-Links from places on the Internet that helped write this:
 
-(The most useful ones are [9], [1], [3] and [2].)
+* [Implementing a Strong Code Review Culture](https://www.youtube.com/watch?v=PJjmw9TRB7s) inspired this guide.
+* Much of this page is adapted from [thoughtbot's code review guide](https://github.com/thoughtbot/guides/blob/main/code-review/README.md).
+* [The Art of Code Review: A Dropbox Story](https://www.objc.io/issues/22-scale/dropbox/) walks through the review process on the Dropbox iOS team.
 
-* [1] [Talk - Implementing a Strong Code-Review culture](https://www.youtube.com/watch?v=PJjmw9TRB7s) - the talk that inspired this.
-* [2] [Thoughtbot's Guide for Code-Review](https://github.com/thoughtbot/guides/blob/master/code-review/README.md) - straight to the point guidelines on code review. A lot of the content was taken from there.
-* [3]  [Pull request templates make code review easier](https://quickleft.com/blog/pull-request-templates-make-code-review-easier/) - introduction to pull request templates.
-* [4] some articles on how to write good commit messages - [first](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html), [second](http://www.slideshare.net/TarinGamberini/commit-messages-goodpractices),  [third](https://wiki.openstack.org/wiki/GitCommitMessages)
-* [5] [Am I My Code?](http://mfeckie.github.io/Am-I-My-Code/) - this article explores some strategies for giving feedback when reviewing code.
-* [6] [Code review at the Dropbox iOS team](http://www.objc.io/issue-22/dropbox.html) - the article goes over their whole process of review. It has some interesting ideas.
-* [7] [Code Review Checklist](http://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/) - from Fog Creek Software
-* [8] [Effective code review tips](http://blog.fogcreek.com/effective-code-reviews-9-tips-from-a-converted-skeptic/) - from Fog Creek Software
-* [9] [Code Review Best Practices](http://kevinlondon.com/2015/05/05/code-review-best-practices.html) - really good article on code review best practices
-* [10] [11 proven practices to improve code reviews](http://www.ibm.com/developerworks/rational/library/11-proven-practices-for-peer-review/) - nice article backed by data from studies.
-* [11] [Pull request template bookmarklet](https://quickleft.com/blog/pull-request-template-bookmarklet/)
-* [12] [Pull request template chrome extension](https://github.com/sprintly/pull-request-template-chrome-extension)
-
-
-Thanks to @marionzualo for compiling this list.
-https://gist.github.com/marionzualo/82fbf4e3d20ef253d3ef
+Thanks to [@marionzualo](https://gist.github.com/marionzualo/82fbf4e3d20ef253d3ef) for compiling the original list.
